@@ -1,0 +1,15 @@
+name: "goclockify"
+arch: "arm64"
+platform: "linux"
+version: "v${VERSION}"
+section: "default"
+priority: "extra"
+maintainer: "Temuri Takalandze <takalandzet@gmail.com>"
+description: |
+  CLI client for Clockify time tracker.
+vendor: "ABGEO"
+homepage: "https://github.com/ABGEO/goclockify"
+license: "MIT"
+bindir: "/usr/local/bin"
+files:
+  /tmp/build/output/goclockify-*-linux-aarch64: "/usr/local/bin/goclockify"
